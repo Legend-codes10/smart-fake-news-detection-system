@@ -1,0 +1,26 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+
+# Runtime user data (SQLite prediction history)
+data/history.db
+data/*.db-journal
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
