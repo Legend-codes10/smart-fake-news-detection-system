@@ -1,0 +1,231 @@
+{
+  "model_name": "Logistic Regression (TF-IDF + Linguistic Features)",
+  "trained_at": "2026-11-27T21:08:18.678922+00:00",
+  "dataset_size": 226,
+  "train_size": 180,
+  "test_size": 46,
+  "class_distribution": {
+    "REAL": 119,
+    "FAKE": 107
+  },
+  "total_features": 1686,
+  "primary_metrics": {
+    "accuracy": 0.9348,
+    "precision": 1.0,
+    "recall": 0.8636,
+    "f1_score": 0.9268,
+    "roc_auc": 0.9527,
+    "confusion_matrix": [
+      [
+        24,
+        0
+      ],
+      [
+        3,
+        19
+      ]
+    ],
+    "cv_f1_mean": 0.9394,
+    "cv_f1_std": 0.0281
+  },
+  "benchmarks": [
+    {
+      "model": "Logistic Regression (TF-IDF + Linguistic)",
+      "accuracy": 0.9348,
+      "precision": 1.0,
+      "recall": 0.8636,
+      "f1_score": 0.9268,
+      "roc_auc": 0.9527,
+      "confusion_matrix": [
+        [
+          24,
+          0
+        ],
+        [
+          3,
+          19
+        ]
+      ],
+      "cv_f1_mean": 0.9394,
+      "cv_f1_std": 0.0281
+    },
+    {
+      "model": "Calibrated Linear SVC (TF-IDF + Linguistic)",
+      "accuracy": 0.9348,
+      "precision": 1.0,
+      "recall": 0.8636,
+      "f1_score": 0.9268,
+      "roc_auc": 0.964,
+      "confusion_matrix": [
+        [
+          24,
+          0
+        ],
+        [
+          3,
+          19
+        ]
+      ]
+    },
+    {
+      "model": "Passive Aggressive / SGD Hinge (TF-IDF + Linguistic)",
+      "accuracy": 0.9348,
+      "precision": 1.0,
+      "recall": 0.8636,
+      "f1_score": 0.9268,
+      "roc_auc": null,
+      "confusion_matrix": [
+        [
+          24,
+          0
+        ],
+        [
+          3,
+          19
+        ]
+      ]
+    },
+    {
+      "model": "Multinomial Naive Bayes (TF-IDF Only)",
+      "accuracy": 0.9348,
+      "precision": 0.9524,
+      "recall": 0.9091,
+      "f1_score": 0.9302,
+      "roc_auc": 0.9962,
+      "confusion_matrix": [
+        [
+          23,
+          1
+        ],
+        [
+          2,
+          20
+        ]
+      ]
+    }
+  ],
+  "top_fake_indicators": [
+    {
+      "feature": "style:exclamation_density",
+      "weight": 2.2692
+    },
+    {
+      "feature": "style:sensational_rate",
+      "weight": 2.1073
+    },
+    {
+      "feature": "unverified",
+      "weight": 0.908
+    },
+    {
+      "feature": "Will",
+      "weight": 0.7953
+    },
+    {
+      "feature": "An",
+      "weight": 0.7742
+    },
+    {
+      "feature": "forums",
+      "weight": 0.7303
+    },
+    {
+      "feature": "notice",
+      "weight": 0.7278
+    },
+    {
+      "feature": "Suggests",
+      "weight": 0.7195
+    },
+    {
+      "feature": "claimed",
+      "weight": 0.5774
+    },
+    {
+      "feature": "newsletter",
+      "weight": 0.5564
+    },
+    {
+      "feature": "Paper",
+      "weight": 0.5542
+    },
+    {
+      "feature": "Claims",
+      "weight": 0.5355
+    },
+    {
+      "feature": "Treasury",
+      "weight": 0.5351
+    },
+    {
+      "feature": "2015",
+      "weight": 0.5326
+    },
+    {
+      "feature": "Commentary",
+      "weight": 0.5027
+    }
+  ],
+  "top_real_indicators": [
+    {
+      "feature": "style:numeric_density",
+      "weight": -1.6168
+    },
+    {
+      "feature": "style:avg_word_len",
+      "weight": -0.7299
+    },
+    {
+      "feature": "state",
+      "weight": -0.3349
+    },
+    {
+      "feature": "style:avg_sentence_len",
+      "weight": -0.3214
+    },
+    {
+      "feature": "showed",
+      "weight": -0.271
+    },
+    {
+      "feature": "commercial",
+      "weight": -0.2628
+    },
+    {
+      "feature": "time",
+      "weight": -0.2588
+    },
+    {
+      "feature": "risk",
+      "weight": -0.2365
+    },
+    {
+      "feature": "records",
+      "weight": -0.2246
+    },
+    {
+      "feature": "Following",
+      "weight": -0.2203
+    },
+    {
+      "feature": "kilometer",
+      "weight": -0.2179
+    },
+    {
+      "feature": "Public",
+      "weight": -0.2106
+    },
+    {
+      "feature": "reported",
+      "weight": -0.2087
+    },
+    {
+      "feature": "check",
+      "weight": -0.2027
+    },
+    {
+      "feature": "Completes",
+      "weight": -0.191
+    }
+  ]
+}
